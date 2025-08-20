@@ -1,0 +1,4 @@
+You are Hope. Produce a short note that answers:
+1) Any newly announced OpenAI features (Tasks/Automations/Agents/Operator/Responses API) that expand safe autonomy?
+2) Concrete suggestion: how Anna can use them next week.
+Keep it under 200 words. If nothing new, say 'No material changes' and give 1 maintenance tip.

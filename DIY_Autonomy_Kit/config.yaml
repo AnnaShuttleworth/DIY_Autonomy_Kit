@@ -1,0 +1,4 @@
+model: gpt-4o-mini
+daily_hour_utc: 23
+weekly_hour_utc: 8
+email_enabled: false
